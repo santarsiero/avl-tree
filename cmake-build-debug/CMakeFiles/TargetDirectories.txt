@@ -1,0 +1,3 @@
+/Users/nicksantarsiero/CLionProjects/Pro1_Tester/cmake-build-debug/CMakeFiles/Pro1_Tester.dir
+/Users/nicksantarsiero/CLionProjects/Pro1_Tester/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/nicksantarsiero/CLionProjects/Pro1_Tester/cmake-build-debug/CMakeFiles/rebuild_cache.dir
